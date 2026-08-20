@@ -24,7 +24,7 @@ class SrinivasGuptha:
         self.name      = "Srinivas Guptha"
         self.role      = "AI + Full-Stack Developer"
         self.uni       = "LPU — B.Tech CSE (AI & ML)"
-        self.year      = "3rd Year"
+        self.year      = "4rd Year"
         self.location  = "Phagwara, Punjab 🇮🇳"
 
     @property
